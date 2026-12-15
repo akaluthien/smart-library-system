@@ -1,0 +1,8 @@
+db.url=jdbc:mysql://localhost:3306/smart_library?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Europe/Istanbul&characterEncoding=UTF-8
+db.username=root
+db.password=
+library.loan.days=14
+library.max_active_loans=5
+library.penalty.daily_rate=5.00
+library.noshow.grace_minutes=15
+library.reservation.hold_hours=48

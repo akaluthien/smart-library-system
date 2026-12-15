@@ -1,0 +1,49 @@
+.root {
+    -app-bg: #111412;
+    -app-surface: #1A1E1C;
+    -app-subtle: #232926;
+    -app-sidebar: #151917;
+    -app-border: #2A312D;
+    -app-border-strong: #3B443F;
+    -app-text: #F0EFEA;
+    -app-text-secondary: #A4ACA5;
+    -app-text-muted: #727A74;
+    -app-accent: #40916C;
+    -app-accent-hover: #52B788;
+    -app-accent-soft: #1C3328;
+    -app-accent-text: #95D5B2;
+    -app-amber: #D98F3E;
+    -app-amber-hover: #E6A154;
+    -app-danger: #D65A4B;
+    -app-danger-hover: #E37163;
+    -app-success: #2D8A62;
+    -app-success-hover: #38A173;
+    -app-badge-success-bg: #1C3328;
+    -app-badge-success-fg: #95D5B2;
+    -app-badge-warning-bg: #382A16;
+    -app-badge-warning-fg: #F4C27F;
+    -app-badge-danger-bg: #3A1E1B;
+    -app-badge-danger-fg: #F29B91;
+    -app-badge-info-bg: #192E38;
+    -app-badge-info-fg: #8CCCE0;
+    -app-badge-purple-bg: #2A213B;
+    -app-badge-purple-fg: #C9B3EC;
+    -app-badge-neutral-bg: #252A27;
+    -app-badge-neutral-fg: #B9C0BA;
+    -app-row-hover: #212724;
+    -app-row-selected: #1E3228;
+    -app-info-bg: #182921;
+    -app-info-border: #294A3B;
+    -app-info-fg: #A8DEC0;
+    -app-hero-start: #183428;
+    -app-hero-end: #234C3A;
+}
+
+.chart-pie-label {
+    -fx-fill: -app-text-secondary;
+}
+
+.chart-vertical-grid-lines,
+.chart-horizontal-grid-lines {
+    -fx-stroke: #2A312D;
+}
